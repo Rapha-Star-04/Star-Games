@@ -1,0 +1,418 @@
+/* 1. FONTE E REGRAS GERAIS */
+@font-face {
+    font-family: "Pixel";
+    src: url("Fontes/PixelOperator8-Bold.ttf") format("truetype");
+}
+
+* {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* 2. PÁGINA INICIAL */
+.home {
+    background: black;
+}
+
+.logo {
+    width: 130px;
+    height: auto;
+    position: absolute;
+    top: -75px;
+    left: -5px;
+}
+
+.linha-vermelha {
+    width: 1370px;
+    height: 6px;
+    background: rgb(255, 0, 0);
+    border: 2px solid rgb(170, 1, 1);
+    position: absolute;
+    top: 90px;
+    left: -5px;
+}
+
+#Jogo1 {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 140px;
+    left: 265px;
+}
+#Jogo2 {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 140px;
+    left: 460px;
+}
+
+#nome-jogo1{
+    color: #ffd000;
+    -webkit-text-stroke-color: #ffa600;
+    -webkit-text-stroke-width: 1px;
+    font-family: Pixel;
+    position: absolute;
+    top: 140px;
+    left: 15px;
+}
+#nome-jogo2{
+    color: #ffd000;
+    -webkit-text-stroke-color: #ffa600;
+    -webkit-text-stroke-width: 1px;
+    font-family: Pixel;
+    position: absolute;
+    top: 180px;
+    left: 15px;
+}
+
+#Titulo_dev{
+    font-size: 10px;
+    font-family: Pixel;
+    color: #9000f0;
+    -webkit-text-stroke-color: #7e03cf;
+    -webkit-text-stroke-width: 1px;
+    position: absolute;
+    top: 52px;
+    left: 1225px;
+}
+
+#Titulo1{
+    color: #ffd000;
+    -webkit-text-stroke-color: #ffa600;
+    -webkit-text-stroke-width: 2px;
+    font-family: Pixel;
+    font-size: 30px;
+    position: absolute;
+    top: 20px;
+    left: 400px;
+}
+
+#div_linha{
+    border: none;
+    height: 563px;
+    width: 6px;
+    background-color: red;
+    border: 2px solid rgb(170, 0, 0);
+    position: absolute;
+    left: 215px;
+    top: 86px;
+}
+
+
+/* 3. PÁGINAS DOS JOGOS */
+.Default {
+    background: white;
+    color: black;
+    font-family: Pixel;
+}
+
+.Default header {
+    height: 180px;
+    position: relative;
+}
+
+
+#Titulo_Block,
+#Titulo_Switch {
+    display: block;
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    object-fit: contain;
+}
+
+#Titulo_Block {
+    width: 410px;
+    height: 230px;
+}
+
+#Titulo_Switch {
+    width: 285px;
+    height: 220px;
+}
+
+#LinhaP {
+    position: absolute;
+    top: 175px;
+    left: -8px;
+    width: 1348px;
+    margin: 0;
+    border: 2px solid #161616;
+}
+
+#TextoP {
+    width: 90%;
+    max-width: 900px;
+    margin: 55px auto 35px;
+    padding: 0 15px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+#TextoP section {
+    margin-bottom: 40px;
+}
+
+#TextoP h2 {
+    color: #263a5a;
+    font-size: 26px;
+    border-bottom: 2px solid #52657a;
+    padding-bottom: 8px;
+}
+
+#TextoP h3 {
+    color: #52657a;
+    font-size: 20px;
+}
+
+#TextoP ul {
+    padding-left: 35px;
+}
+
+#TextoP li {
+    margin-bottom: 8px;
+}
+
+.Recuo {
+    margin-left: 25px;
+}
+
+.Skins {
+    display: block;
+    width: 55px;
+    height: 100px;
+    object-fit: contain;
+    margin-left: 275px ;
+}
+
+.Titulos {
+    display: block;
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+    margin-left: 85px ;
+}
+
+.Skins2 {
+    display: inline-block;
+    width: 140px;
+    height: 130px;
+    object-fit: contain;
+    margin: 15px;
+}
+
+.Skins3 {
+    width: 110px;
+    height: 110px;
+    margin-left: 40px;
+}
+
+/* ROBOT CAOS */
+
+.OutrosR {
+    width: 110px;
+    height: 110px;
+    margin-left: 40px;
+}
+
+#Jogo3 {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 140px;
+    left: 655px;
+}
+
+#nome-jogo3 {
+    color: #ffd000;
+    -webkit-text-stroke-color: #ffa600;
+    -webkit-text-stroke-width: 1px;
+    font-family: Pixel;
+    position: absolute;
+    top: 220px;
+    left: 15px;
+}
+
+#Titulo_Robot{
+    position: absolute;
+    top: -35px;
+    left: 400px;
+    width: 300px;
+    height: auto;
+    margin-left: 85px ; 
+}
+
+.Fundo{
+    border: 4px solid rgb(98, 98, 98);
+    margin-left: 200px;
+    height: 200px;
+    width: auto;
+}
+
+/* 4. CELULAR: só estas regras mudam o layout em telas estreitas */
+@media (max-width: 600px) {
+    .home {
+        padding: 15px 10px 30px;
+    }
+
+    #Titulo1{
+        position: absolute;
+        top: 270px;
+    }
+    #Titulo_dev{
+        position: absolute;
+        top: 700px;
+    }
+
+    .logo {
+        width: 300px;
+        position: absolute;
+        top: -155px;
+    }
+
+    .linha-vermelha {
+        width: 380px;
+        margin: 35px 0 20px;
+        position: absolute;
+        top: 210px;
+    }
+
+    .cabecalho-home h1 {
+        font-size: clamp(17px, 5vw, 22px);
+        margin-bottom: 25px;
+    }
+
+    #Jogo1{
+        width: 140px;
+        height: 140px;
+        position: absolute;
+        top: 335px;
+        left: 30px;
+    }
+    #Jogo2{
+        width: 140px;
+        height: 140px;
+        position: absolute;
+        top: 335px;
+        left: 220px;
+    }
+
+    #nome-jogo1 {
+        color: white;
+        font-size: clamp(10px, 3.2vw, 14px);
+        margin-top: 5px;
+        position: absolute;
+        left: 40px;
+        top: 490px;
+    }
+    #nome-jogo2 {
+        color: white;
+        font-size: clamp(10px, 3.2vw, 14px);
+        margin-top: 5px;
+        position: absolute;
+        left: 225px;
+        top: 490px;
+    }
+
+    .Default header {
+        height: 155px;
+    }
+
+    #Titulo_Block {
+        width: 85%;
+        height: 190px;
+        top: -15px;
+    }
+
+    #Titulo_Switch {
+        width: 75%;
+        height: 180px;
+        top: -15px;
+    }
+
+    #LinhaP {
+        top: 150px;
+    }
+
+    #TextoP {
+        width: 96%;
+        margin: 35px auto 25px;
+        padding: 0 8px;
+        font-size: 14px;
+    }
+
+    #TextoP h2 {
+        font-size: 21px;
+    }
+
+    #TextoP h3 {
+        font-size: 17px;
+    }
+
+    #TextoP ul {
+        padding-left: 25px;
+    }
+
+    .Recuo {
+        margin-left: 12px;
+    }
+
+    .Skins {
+        width: 55px;
+        height: 90px;
+        margin-left: 135px;
+    }
+
+    .Titulos {
+        width: 95%;
+        margin: 20px auto 30px;
+    }
+
+    .Skins2 {
+        width: 95px;
+        height: 95px;
+        margin: 8px;
+    }
+
+    .Skins3 {
+        width: 110px;
+        height: 100px;
+        margin-left: 40px;
+    }
+    /* ROBOT CAOS - CELULAR */
+    
+    #Jogo3 {
+        width: 140px;
+        height: 140px;
+        position: absolute;
+        top: 535px;
+        left: 125px;
+    }
+
+    #nome-jogo3 {
+        color: white;
+        font-size: clamp(10px, 3.2vw, 14px);
+        position: absolute;
+        left: 125px;
+        top: 685px;
+    }
+
+    #Titulo_dev {
+        top: 850px;
+    }
+
+    #Titulo_Robot{
+        position: absolute;
+        top: -35px;
+        left: 400px;
+        width: 300px;
+        height: auto;
+        margin-left: 85px ; 
+    }
+}
+
